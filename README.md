@@ -26,7 +26,7 @@ This project focuses on analyzing customer sales and profitability using SQL Ser
 The dashboard highlights important business insights related to sales performance, profitability, customer segments, product categories, and regional trends.
 
 ## Dashboard Preview
-![Customer Sales & Profit Analysis Dashboard](Customer_Sales_Profit_Analysis_Dashboard.png)
+![Customer Sales & Profit Analysis Dashboard](Screenshot%202026-12-01%20201811.png)
 
 ## Project Objective
 The objective of this project is to transform sales data into meaningful business insights and support data-driven decision-making through SQL analysis and interactive Power BI visualizations.
